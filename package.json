@@ -1,0 +1,14 @@
+{
+  "name": "pr7-juice-shop-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ПР7. Проверка поиска товаров в OWASP Juice Shop",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
